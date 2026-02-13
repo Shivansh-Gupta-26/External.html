@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>End Term Examination</title>
+<style>
+box{
+background color:grey;
+}
+</style>
+</head>
+<body align="center">
+<div class="box">
+<h1>Student Registration Form</h1>
+<form action="submit.php" method="Post">
+<label for="name">Full Name</label>
+<input type="text" id="Full Name" name="Full Name" placeholder="Enter your Name" required>
+<br><br>
+<label for="email">Email</label>
+<input type="email" id="Email" name="Email" placeholder="Enter your Email" required>
+<br><br>
+<label for="tel">Phone No:-</label>
+<input type="tel" id="tel" name="Phone No:-" placeholder="Enter your Number" required>
+<br><br>
+ <label for="select">Course:-</label>
+ <select name="select" id="select">
+ <option value="Select Course">Select Course</option>
+ <optgroup label="Undergraduate Courses">
+ <option value="B.Tech">B.Tech</option>
+ </optgroup>
+
+ <optgroup label="Postgraduate Courses">
+ <option value="M.Tech">M.Tech</option>
+ <option value="M.Sc">M.Sc</option>
+ </optgroup>
+ </select>
+<br><br>
+<label for="radio">Gender</label>
+<input type="radio" id="Gender" name="Gender" value="male" required>
+<label for="male">Male</label>
+<Input type="radio" id="female" name="Gender" value="female" required>
+<label for="female">Female</label>
+<Input type="radio" id="Other" name="Gender" value="Other" required>
+<label for="Other">Other</label>
+<br><br>
+<label for="add">Address:</label>
+<textarea name="text" Id="add" rows="5" cols="50" required></textarea>
+<br><br>
+<button type="submit">Register</button>
+<button type="reset">Clear</button>
+</form>
+</div>
+</body>
+</html>
